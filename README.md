@@ -93,3 +93,5 @@ Users should be able to select one or more devices from the table and open a cha
 - [ ] The drawer can be closed and reopened without losing conversation state
 
 **Notes:** Focus on the UI/UX — layout, interaction feel, and polish. The mock service handles the "backend" for you.
+
+🚀 Got time left? Feel free to go beyond the brief — add a feature, improve the UX, surprise us. We love seeing creativity and initiative.
