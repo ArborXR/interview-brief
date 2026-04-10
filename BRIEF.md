@@ -39,13 +39,15 @@ That's it. The app will be available at `http://localhost` and Vite will hot-rel
 
 ## The Sample App
 
-This is a Laravel 12 app with Tailwind CSS. It comes pre-configured with:
+This is a Laravel 12 app built with **Livewire 4**, **Tailwind CSS 4**, and **[Flux](https://fluxui.dev)** (Livewire's official UI component library). Alpine.js is included via Livewire. It comes pre-configured with:
 
 - ArborXR branding and a simple app layout (sidebar navigation, top bar)
-- A **Devices** index page displaying a table of VR devices (seeded data)
+- A **Devices** index page displaying a table of VR devices (powered by [Sushi](https://github.com/calebporzio/sushi) — no database setup needed)
 - A search bar to filter devices
 - Row selection (checkboxes) on the devices table
 - A mock AI Agent service (`App\Services\MockAgentService`) that returns structured responses — no real AI integration needed
+
+> **Tip:** Flux provides ready-made components like `<flux:button>`, `<flux:input>`, `<flux:modal>`, etc. Feel free to use them — check the [Flux docs](https://fluxui.dev/docs) for the full list.
 
 The mock agent returns messages in this shape:
 
