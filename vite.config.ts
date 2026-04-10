@@ -7,7 +7,7 @@ export default defineConfig({
         host: '0.0.0.0',
         port: 80,
         strictPort: true,
-        origin: 'http://localhost:5173',
+        origin: 'http://127.0.0.1:5173',
         cors: true,
         watch: {
             usePolling: true,
