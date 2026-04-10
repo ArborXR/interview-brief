@@ -11,7 +11,7 @@
 **⏱ Expected time: ~1 hour.** Feel free to time yourself — we want to respect everyone's time and won't favor candidates who blatantly went past the hour.
 **🤖 A note on AI:** We highly recommend avoiding AI for this exercise. At ArborXR we use AI extensively, but we need to evaluate *your* skills — we already know what Claude can do ;) We'll ask you about your code during the interview, so it's best if you own every line.
 
-> TL;DR: Use AI at your own risk. If we feel you've been vibe-coding without critical thinking, it will impact our assessment. Less is more — we'd rather see less human code than AI slop.
+*TL;DR: Use AI at your own risk. If we feel you've been vibe-coding without critical thinking, it will impact our assessment. Less is more — we'd rather see less human code than AI slop.*
 
 **🎨 Show us who you are.** This exercise is intentionally "vanilla" so you can show us your personality. Want to add a slick interaction, animation, or custom component? Go for it. There are no right or wrong answers — just be yourself and have fun.
 NB: During the interview, we'll ask you to tackle three small tickets live while sharing your screen. Nothing scary — just a chance to see how you work in real time.
