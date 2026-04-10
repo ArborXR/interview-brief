@@ -5,9 +5,9 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
     server: {
         host: '0.0.0.0',
-        port: 443,
+        port: 80,
         strictPort: true,
-        origin: 'https://vite.local',
+        origin: 'http://localhost:5173',
         cors: true,
         watch: {
             usePolling: true,

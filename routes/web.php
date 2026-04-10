@@ -1,7 +1,8 @@
 <?php
 
+use App\Livewire\DeviceIndex;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::redirect('/', '/devices');
+
+Route::get('/devices', DeviceIndex::class);

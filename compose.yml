@@ -32,9 +32,3 @@ services:
         - NODE_ENV=development
         - COREPACK_ENABLE_DOWNLOAD_PROMPT=0
       tty: true
-      networks:
-        default:
-          aliases:
-            - vite.local
-      labels:
-        - dev.orbstack.domains=vite.local

@@ -1,8 +1,6 @@
 *.log
 .DS_Store
-.env
-.env.backup
-.env.production
+
 .phpactor.json
 .phpunit.result.cache
 /.fleet
@@ -28,3 +26,5 @@ Thumbs.db
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+_BRIEF.md
+_INTERVIEW_TASKS.md

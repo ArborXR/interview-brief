@@ -5,13 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>{{ config('app.name', 'Sample') }}</title>
+    <title>{{ $title ?? config('app.name', 'ArborXR') }}</title>
 
     @vite(['resources/css/app.css', 'resources/js/app.ts'])
+    @livewireStyles
 </head>
 <body class="antialiased">
-    <div id="app">
-        kjhkjh
-    </div>
+    {{ $slot }}
+
+    @livewireScripts
 </body>
 </html>
