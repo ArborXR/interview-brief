@@ -152,7 +152,6 @@ class Device extends Model
         ],
     ];
 
-
     public function getStatusColorAttribute(): string
     {
         return match ($this->status) {

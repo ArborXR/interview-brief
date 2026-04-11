@@ -31,8 +31,7 @@
                    'text-zinc-500 hover:bg-zinc-50 hover:text-zinc-900' => !request()->is('devices*'),
                ])>
                 <svg class="size-4 shrink-0 text-zinc-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
-                    <path fill-rule="evenodd" d="M2 4.25A2.25 2.25 0 0 1 4.25 2h11.5A2.25 2.25 0 0 1 18 4.25v8.5A2.25 2.25 0 0 1 15.75 15h-3.105a3.501 3.501 0 0 1 1.1 1.677A.75.75 0 0 1 13.026 17H6.974a.75.75 0 0 1-.719-.948 3.501 3.501 0 0 1
- 1.1-1.677H4.25A2.25 2.25 0 0 1 2 12.75v-8.5Zm1.5 0a.75.75 0 0 1 .75-.75h11.5a.75.75 0 0 1 .75.75v7.5a.75.75 0 0 1-.75.75H4.25a.75.75 0 0 1-.75-.75v-7.5Z" clip-rule="evenodd" />
+                    <path fill-rule="evenodd" d="M2 4.25A2.25 2.25 0 0 1 4.25 2h11.5A2.25 2.25 0 0 1 18 4.25v8.5A2.25 2.25 0 0 1 15.75 15h-3.105a3.501 3.501 0 0 1 1.1 1.677A.75.75 0 0 1 13.026 17H6.974a.75.75 0 0 1-.719-.948 3.501 3.501 0 0 1 1.1-1.677H4.25A2.25 2.25 0 0 1 2 12.75v-8.5Zm1.5 0a.75.75 0 0 1 .75-.75h11.5a.75.75 0 0 1 .75.75v7.5a.75.75 0 0 1-.75.75H4.25a.75.75 0 0 1-.75-.75v-7.5Z" clip-rule="evenodd" />
                 </svg>
                 Devices
             </a>
@@ -48,7 +47,7 @@
 
         {{-- Footer --}}
         <div class="border-t border-zinc-100 px-5 py-3">
-            <p class="text-[11px] text-zinc-400">Sample App</p>
+            <p class="text-[11px] text-zinc-400">{{ date('Y') }} Jeremy Kenedy</p>
         </div>
     </aside>
 
@@ -62,7 +61,8 @@
         </button>
 
         <div class="flex items-center gap-2">
-            <img src="/imgs/logo-icon.svg" alt="ArborXR" class="h-5 w-auto" />
+            {{-- Logo was showing twice, so i commented it out. not sure if that was intentional. --}}
+            {{-- <img src="/imgs/logo-icon.svg" alt="ArborXR" class="h-5 w-auto" /> --}}
             <img src="/imgs/logo-dark.svg" alt="ArborXR" class="h-3.5 w-auto" />
         </div>
 

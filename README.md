@@ -83,14 +83,14 @@ Users should be able to select one or more devices from the table and open a cha
 
 **Acceptance Criteria:**
 
-- [ ] Selecting devices in the table enables an "Ask Agent" button (or similar entry point)
-- [ ] Clicking the button opens a slide-over / drawer panel
-- [ ] The drawer displays which devices are selected
-- [ ] Users can type a message and send it to the mock agent service
-- [ ] Agent responses are displayed in a chat-style conversation thread
+- [X] Selecting devices in the table enables an "Ask Agent" button (or similar entry point)
+- [X] Clicking the button opens a slide-over / drawer panel
+- [X] The drawer displays which devices are selected
+- [X] Users can type a message and send it to the mock agent service
+- [X] Agent responses are displayed in a chat-style conversation thread
 - [ ] When an agent response includes `actions`, render them as clickable buttons in the conversation
 - [ ] Clicking an action button sends its label back as a new user message
-- [ ] The drawer can be closed and reopened without losing conversation state
+- [X] The drawer can be closed and reopened without losing conversation state
 
 **Notes:** Focus on the UI/UX — layout, interaction feel, and polish. The mock service handles the "backend" for you.
 

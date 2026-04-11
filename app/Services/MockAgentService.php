@@ -56,8 +56,8 @@ class MockAgentService
     private function buildResponse(string $content, array $actions = []): array
     {
         $response = [
-            'id' => 'msg_' . uniqid(),
-            'content' => $content,
+            'id'        => 'msg_' . uniqid(),
+            'content'   => $content,
             'timestamp' => now()->toDateTimeString(),
         ];
 
