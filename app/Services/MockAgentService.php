@@ -18,6 +18,10 @@ class MockAgentService
 
         $normalized = strtolower($message);
 
+        if ($this->isConfirmation($normalized)) {
+            return $this->buildResponse($this->confirmationResponse());
+        }
+
         if (str_contains($normalized, 'deploy')) {
             return $this->buildResponse(
                 $this->deployResponse($deviceIds),
@@ -41,10 +45,6 @@ class MockAgentService
 
         if (str_contains($normalized, 'status')) {
             return $this->buildResponse($this->statusResponse());
-        }
-
-        if ($this->isConfirmation($normalized)) {
-            return $this->buildResponse($this->confirmationResponse());
         }
 
         return $this->buildResponse($this->fallbackResponse());
