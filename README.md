@@ -88,8 +88,8 @@ Users should be able to select one or more devices from the table and open a cha
 - [X] The drawer displays which devices are selected
 - [X] Users can type a message and send it to the mock agent service
 - [X] Agent responses are displayed in a chat-style conversation thread
-- [ ] When an agent response includes `actions`, render them as clickable buttons in the conversation
-- [ ] Clicking an action button sends its label back as a new user message
+- [X] When an agent response includes `actions`, render them as clickable buttons in the conversation
+- [X] Clicking an action button sends its label back as a new user message
 - [X] The drawer can be closed and reopened without losing conversation state
 
 **Notes:** Focus on the UI/UX — layout, interaction feel, and polish. The mock service handles the "backend" for you.
